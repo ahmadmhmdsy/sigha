@@ -131,7 +131,7 @@ dependencies {
     implementation("dev.ffmpegkit-maintained:ffmpeg-kit-full:8.1.9")
     implementation("com.tom-roush:pdfbox-android:2.0.27.0")
     implementation("org.apache.commons:commons-compress:1.28.0")
-    implementation("org.tukaani:xz:1.12")
+    implementation("org.tukaani:xz:1.13")
 
     // Optional OCR model support (Tesseract4Android, Apache-2.0)
     implementation("cz.adaptech.tesseract4android:tesseract4android:4.9.0")
